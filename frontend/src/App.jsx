@@ -2,6 +2,7 @@ import { useState } from "react";
 import ClienteList from "./Components/ClienteList";
 import ClienteForm from "./Components/ClienteForm";
 import ClienteEdit from "./Components/ClienteEdit";
+import './App.css'
 import api from "./api";
 
 export default function App() {
