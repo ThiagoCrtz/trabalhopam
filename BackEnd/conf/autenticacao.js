@@ -106,4 +106,3 @@ async function updateCliente(Nome, Idade, UF,ID ) {
 // selectFull();
 // selectById(2);
 module.exports = { selectFull, selectById, deleteById, insertCliente,updateCliente}
-

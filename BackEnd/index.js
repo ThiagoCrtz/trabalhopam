@@ -5,7 +5,7 @@ let cors = require('cors');
 let methodOvirride = require('method-override');
 const app = express();
 const port = 3000;
-app.use(cors());  
+
 // Permite que você use verbos HTTP
 app.use(methodOvirride('X-HTTP-Method'));
 app.use(methodOvirride('X-HTTP-Method-Override'));
@@ -42,7 +42,7 @@ app.get('/clientes/:id', async (req, res) => {
 
 
 // ROTEAMENTO PARA INSERIR
-app.post('/clientes', async (req, res) => { 
+app.post('/clientes/', async (req, res) => { 
   const Nome = req.body.Nome;
   const Idade = req.body.Idade;
   const UF = req.body.UF;
@@ -77,4 +77,3 @@ app.delete('/clientes/:id', async (req, res) => {
 app.listen(port, () => {
     console.log(`Example app listening at http://localhost:${port}`);
 });
-
